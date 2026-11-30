@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101010">
+<title>DonutXSMP — Official Store</title>
+<style>
+:root{--bg:#0c0d0f;--panel:#15171a;--panel2:#1c1f23;--text:#f6f4ef;--muted:#a5a7aa;--orange:#ff9d24;--orange2:#ffbd59;--line:#2b2e33}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% -15%,#3a2410 0%,transparent 42%),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Arial,sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+nav{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff12}
+.brand{font-size:21px;font-weight:950;letter-spacing:-1px}.brand span{color:var(--orange)}
+.navlinks{display:flex;gap:27px;color:#d1d1d1;font-size:14px}.navlinks a:hover{color:var(--orange)}
+.pill{border:1px solid #754817;background:#24180c;color:var(--orange2);padding:10px 15px;border-radius:999px;font-size:13px;font-weight:800}
+.hero{padding:92px 0 74px;text-align:center}.eyebrow{display:inline-flex;align-items:center;gap:8px;border:1px solid #67451f;background:#21170d;color:var(--orange2);padding:8px 13px;border-radius:999px;font-size:12px;font-weight:800;letter-spacing:1.3px;text-transform:uppercase}
+.dot{width:7px;height:7px;border-radius:50%;background:#67dc8b;box-shadow:0 0 12px #67dc8b}
+h1{font-size:clamp(43px,8vw,82px);line-height:.98;letter-spacing:-4px;margin:24px 0 18px;font-weight:1000}.gradient{background:linear-gradient(90deg,#fff 15%,#ffc36b 55%,#ff8a00);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{max-width:620px;margin:0 auto;color:var(--muted);font-size:17px;line-height:1.7}.actions{display:flex;justify-content:center;gap:12px;margin-top:30px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 21px;border-radius:12px;font-weight:900;font-size:14px;border:1px solid var(--line);transition:.2s}.btn.primary{background:linear-gradient(135deg,var(--orange2),#ff8a00);color:#1b1207;border:0}.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:0 auto 76px;max-width:760px}.stat{background:#ffffff08;border:1px solid var(--line);border-radius:15px;padding:19px}.stat strong{display:block;font-size:22px}.stat span{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:1px}
+section{padding:35px 0 75px}.section-head{text-align:center;margin-bottom:30px}.kicker{color:var(--orange);font-size:12px;font-weight:900;letter-spacing:2px;text-transform:uppercase}.section-head h2{font-size:clamp(30px,5vw,44px);letter-spacing:-1.5px;margin:9px 0}.section-head p{color:var(--muted);margin:0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{position:relative;background:linear-gradient(160deg,#1a1c20,#111214);border:1px solid var(--line);border-radius:19px;padding:25px;overflow:hidden}.card.featured{border-color:#a96b25;box-shadow:0 0 35px #ff9d2410}.tag{position:absolute;right:17px;top:17px;background:#38240e;color:var(--orange2);font-size:10px;font-weight:900;padding:6px 9px;border-radius:999px;text-transform:uppercase;letter-spacing:1px}.item-icon{width:48px;height:48px;display:grid;place-items:center;background:#332211;border:1px solid #62421f;border-radius:14px;font-size:24px}.card h3{font-size:21px;margin:18px 0 7px}.desc{font-size:13px;color:var(--muted);min-height:39px;line-height:1.5}.price{font-size:30px;font-weight:950;margin:18px 0 15px}.price small{font-size:12px;color:var(--muted);font-weight:600}.features{padding:0;margin:0 0 22px;list-style:none;color:#d6d6d6;font-size:13px;line-height:2}.features li:before{content:"✓";color:var(--orange);font-weight:900;margin-right:9px}.buy{width:100%;cursor:pointer;background:#282b30;color:white;border:1px solid #3a3e44}.featured .buy{background:var(--orange);color:#1b1207;border:0}
+.notice{margin-top:18px;color:#8f9298;text-align:center;font-size:12px;line-height:1.6}
+.info-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.info{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:25px}.info h3{margin:0 0 10px}.info p{margin:0;color:var(--muted);line-height:1.7;font-size:14px}.copyrow{display:flex;align-items:center;justify-content:space-between;gap:10px;background:#0d0e10;border:1px solid var(--line);border-radius:12px;padding:13px 14px;margin-top:15px;font-family:ui-monospace,monospace}.copyrow button{background:#30200f;color:var(--orange2);border:1px solid #68451f;border-radius:8px;padding:8px 11px;cursor:pointer;font-weight:800}
+.faq{max-width:780px;margin:auto}.faq details{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:17px 19px;margin:10px 0}.faq summary{font-weight:800;cursor:pointer}.faq details p{color:var(--muted);font-size:14px;line-height:1.6}
+footer{border-top:1px solid var(--line);padding:28px 0;color:#898c92;font-size:12px}.foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:760px){.navlinks{gap:13px;font-size:12px}.navlinks a:nth-child(2){display:none}.grid{grid-template-columns:1fr}.stats{gap:7px}.stat{padding:14px 8px}.stat strong{font-size:18px}.stat span{font-size:10px}.info-grid{grid-template-columns:1fr}h1{letter-spacing:-2px}.hero{padding:70px 0 55px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav>
+  <a class="brand" href="#">DONUT<span>X</span>SMP</a>
+  <div class="navlinks"><a href="#store">Store</a><a href="#about">About</a><a href="#faq">FAQ</a></div>
+  <a class="pill" href="#store">Visit Store ↗</a>
+</nav>
+<header class="hero">
+  <div class="eyebrow"><span class="dot"></span> The official DonutXSMP store</div>
+  <h1>SUPPORT THE<br><span class="gradient">ADVENTURE.</span></h1>
+  <p>Gear up, stand out, and support the DonutXSMP community. Browse the store and choose the perks that suit your playstyle.</p>
+  <div class="actions"><a class="btn primary" href="#store">Browse packages →</a><a class="btn" href="#about">About the server</a></div>
+</header>
+<div class="stats">
+  <div class="stat"><strong>⚔️ SMP</strong><span>Survival experience</span></div>
+  <div class="stat"><strong>🌎 Community</strong><span>Play together</span></div>
+  <div class="stat"><strong>🍩 DonutX</strong><span>Make your mark</span></div>
+</div>
+<section id="store">
+  <div class="section-head"><div class="kicker">DonutXSMP ranks</div><h2>Find your <span class="gradient">rank.</span></h2><p>Choose a rank and contact the team through our official Discord to ask about availability and pricing.</p></div>
+  <div class="grid">
+    <article class="card"><div class="item-icon" style="color:#d51d2b">⬟</div><h3 style="color:#d51d2b">Unreal DonutXSMPer</h3><div class="desc">Top-tier DonutXSMP rank.</div><div class="price">Ask on Discord</div><a class="btn buy" href="https://discord.gg/DQ3KZtGdds" target="_blank" rel="noopener">Enquire / Purchase ↗</a></article>
+    <article class="card"><div class="item-icon" style="color:#d41475">⬟</div><h3 style="color:#e52b88">Mythical DonutXSMPer</h3><div class="desc">A mythical supporter rank.</div><div class="price">Ask on Discord</div><a class="btn buy" href="https://discord.gg/DQ3KZtGdds" target="_blank" rel="noopener">Enquire / Purchase ↗</a></article>
+    <article class="card"><div class="item-icon" style="color:#8b16ff">⬟</div><h3 style="color:#a54bff">Legendary DonutXSMPer</h3><div class="desc">A legendary rank in the DonutXSMP lineup.</div><div class="price">Ask on Discord</div><a class="btn buy" href="https://discord.gg/DQ3KZtGdds" target="_blank" rel="noopener">Enquire / Purchase ↗</a></article>
+    <article class="card"><div class="item-icon" style="color:#3125ff">⬟</div><h3 style="color:#625aff">Formidable DonutXSMPer</h3><div class="desc">A formidable supporter rank.</div><div class="price">Ask on Discord</div><a class="btn buy" href="https://discord.gg/DQ3KZtGdds" target="_blank" rel="noopener">Enquire / Purchase ↗</a></article>
+    <article class="card"><div class="item-icon" style="color:#10bfe9">⬟</div><h3 style="color:#26c9ee">Immortal DonutXSMPer</h3><div class="desc">An immortal rank for the community.</div><div class="price">Ask on Discord</div><a class="btn buy" href="https://discord.gg/DQ3KZtGdds" target="_blank" rel="noopener">Enquire / Purchase ↗</a></article>
+    <article class="card featured"><div class="tag">Featured</div><div class="item-icon" style="color:#18e5d1">⬟</div><h3 style="color:#28e6d5">Prodigy DonutXSMPer</h3><div class="desc">The featured Prodigy rank.</div><div class="price">Ask on Discord</div><a class="btn buy" href="https://discord.gg/DQ3KZtGdds" target="_blank" rel="noopener">Enquire / Purchase ↗</a></article>
+    <article class="card"><div class="item-icon" style="color:#00d7a0">⬟</div><h3 style="color:#20ddb0">Official DonutXSMPer</h3><div class="desc">An official DonutXSMP rank.</div><div class="price">Ask on Discord</div><a class="btn buy" href="https://discord.gg/DQ3KZtGdds" target="_blank" rel="noopener">Enquire / Purchase ↗</a></article>
+    <article class="card"><div class="item-icon" style="color:#168b50">⬟</div><h3 style="color:#29a866">Loyal DonutXSMPer</h3><div class="desc">A rank for loyal members of the server.</div><div class="price">Ask on Discord</div><a class="btn buy" href="https://discord.gg/DQ3KZtGdds" target="_blank" rel="noopener">Enquire / Purchase ↗</a></article>
+    <article class="card"><div class="item-icon" style="color:#32e500">⬟</div><h3 style="color:#62ef35">General DonutXSMPer</h3><div class="desc">A general DonutXSMP supporter rank.</div><div class="price">Ask on Discord</div><a class="btn buy" href="https://discord.gg/DQ3KZtGdds" target="_blank" rel="noopener">Enquire / Purchase ↗</a></article>
+    <article class="card"><div class="item-icon" style="color:#a2f000">⬟</div><h3 style="color:#b8f52b">Affiliate DonutXSMPer</h3><div class="desc">An affiliate rank in the DonutXSMP lineup.</div><div class="price">Ask on Discord</div><a class="btn buy" href="https://discord.gg/DQ3KZtGdds" target="_blank" rel="noopener">Enquire / Purchase ↗</a></article>
+  </div>
+  <p class="notice">Rank names and colors are based on your screenshot. Pricing and rank perks have not been provided yet — ask in Discord for details.</p>
+</section>
+<section id="about">
+  <div class="section-head"><div class="kicker">Join the server</div><h2>Your next adventure starts here.</h2><p>Meet the community and jump into DonutXSMP.</p></div>
+  <div class="info-grid">
+    <div class="info"><h3>🎮 Server information</h3><p>Connect to DonutXSMP using the server address below. Replace the placeholder below with your real Java or Bedrock server address.</p><div class="copyrow"><span id="ip">donutx.mcsh.gg</span><button onclick="copyIP()">Copy IP</button></div></div>
+    <div class="info"><h3>💬 Community</h3><p>Join the official DonutXSMP Discord for announcements, support, events, rank enquiries, and updates.</p><div class="actions" style="justify-content:flex-start;margin-top:17px"><a class="btn primary" href="https://discord.gg/DQ3KZtGdds" target="_blank" rel="noopener">Join Discord ↗</a></div></div>
+  </div>
+</section>
+<section id="faq">
+  <div class="section-head"><div class="kicker">Need help?</div><h2>Frequently asked questions</h2></div>
+  <div class="faq">
+    <details><summary>How do I receive a store purchase?</summary><p>After connecting a real store provider, purchases can be delivered in-game automatically. This demo page does not process payments or grant ranks.</p></details>
+    <details><summary>Can I get a refund?</summary><p>Add your server's refund policy and support contact here before opening the store to players.</p></details>
+    <details><summary>Where can I get support?</summary><p>Use your official Discord invite or add a support email to this page.</p></details>
+  </div>
+</section>
+<footer><div class="foot"><span>© 2026 DonutXSMP. All rights reserved.</span><span>Not affiliated with Mojang or Microsoft.</span></div></footer>
+</div>
+<script>
+function copyIP(){const ip=document.getElementById('ip').textContent;navigator.clipboard.writeText(ip).then(()=>{const b=document.querySelector('.copyrow button');b.textContent='Copied!';setTimeout(()=>b.textContent='Copy IP',1500)}).catch(()=>alert('Server IP: '+ip))}
+</script>
+</body>
+</html>
